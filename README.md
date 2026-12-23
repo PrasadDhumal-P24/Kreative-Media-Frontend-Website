@@ -1,16 +1,13 @@
-# React + Vite
+# Kreative Media — Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+## Setup
+1. Extract this folder.
+2. Open it in VS Code.
+3. Run `npm install`.
+4. Run `npm run dev`.
 
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Important
+- The custom hero image is included at `public/hero-studio.webp`.
+- The Instagram destination is intentionally a placeholder in `src/config.js`. Replace it with the client's confirmed official profile URL before publishing.
+- Main palette: Chocolate Brown `#4E342E`, Cream `#F8F4E7`, Burnt Orange `#CC5500`.
+- Fonts: Cormorant Garamond + DM Sans.
